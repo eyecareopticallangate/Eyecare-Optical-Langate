@@ -8,8 +8,8 @@ Files:
 
 SHOP DETAILS INCLUDED:
 EYE CARE OPTICAL
-Main Chowk, Langate - Near Jain's Bank
-WhatsApp: +91 9103307330
+Main Chowk,Near J&k Bank Langate, district Kupwara, Jammu and Kashmir.
+WhatsApp: +91 9103307930
 
 LOGO:
 Add your real logo image to this folder and name it exactly logo.png.
